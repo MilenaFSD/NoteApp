@@ -1,11 +1,11 @@
-# NoteApp
+NoteApp
 
 A simple Node.js command-line app to Create, Read, Update, and Delete (CRUD) notes stored in a JSON file.
 
-## Installation & Run
+Installation & Run
 
 1. Make sure Node.js is installed:
-   ```powershell
+   powershell
    node -v
    npm -v
 
